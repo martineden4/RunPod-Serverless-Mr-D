@@ -109,6 +109,23 @@ release and rebuild.
 
 ### 5. Deploy the website on Vercel
 
+**One-click deploy** — this clones the repo into your account and deploys it as your own Vercel
+project (root directory is preset to `web`):
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmartineden4%2FRunPod-Serverless-Mr-D&root-directory=web&project-name=zimage-generator&repository-name=zimage-generator)
+
+Or paste this link:
+
+```
+https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmartineden4%2FRunPod-Serverless-Mr-D&root-directory=web&project-name=zimage-generator&repository-name=zimage-generator
+```
+
+> You can now also enter your RunPod API key + Endpoint ID directly in the website's **Settings**
+> panel (stored in your browser), so setting Vercel env vars is optional. For keys that never touch
+> the browser, set them as env vars instead (below).
+
+**Or manually:**
+
 1. Go to vercel.com → **New Project** → import your GitHub repo.
 2. **Root Directory:** set to `web`.
 3. **Environment Variables:** add (from `web/.env.example`):
