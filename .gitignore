@@ -1,0 +1,25 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+
+# Env & secrets — NEVER commit these
+.env
+.env.local
+.env*.local
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Model files (never commit large weights; they live on HF / are baked at build time)
+*.safetensors
+*.ckpt
+*.pt

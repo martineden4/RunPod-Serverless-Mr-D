@@ -1,0 +1,12 @@
+{
+  "comment": "Optional preset LoRAs shown in the dropdown. You can ALSO add a LoRA on the fly in the website via the 'Custom LoRA (paste URL)' option — no need to edit this file. To make a LoRA permanent in the dropdown, add an entry here: upload the .safetensors to a Hugging Face repo, copy its '.../resolve/main/<file>.safetensors' link, and add an object to 'loras'.",
+  "loras": [
+    {
+      "id": "none",
+      "label": "Base model (no LoRA)",
+      "url": "",
+      "trigger": "",
+      "defaultStrength": 1.0
+    }
+  ]
+}
